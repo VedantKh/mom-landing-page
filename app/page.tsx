@@ -11,7 +11,6 @@ import {
   Monitor,
   Calculator,
   Microscope,
-  Book,
   CheckCircle,
   Clock,
   Video,
@@ -436,12 +435,12 @@ export default function Home() {
               <p className="max-w-2xl text-amber-700 text-lg leading-relaxed">
                 Every child learns differently, and I celebrate those
                 differences. Here&apos;s how we&apos;ll create magic together in
-                Math, Science, and English.
+                Math and Science.
               </p>
               <div className="w-20 h-0.5 bg-amber-600"></div>
             </div>
 
-            <div className="grid gap-8 md:grid-cols-3 max-w-6xl mx-auto">
+            <div className="grid gap-8 md:grid-cols-2 max-w-4xl mx-auto">
               <Card className="bg-white border-2 border-amber-100 shadow-sm hover:shadow-lg transition-all duration-300 overflow-hidden rounded-3xl">
                 <CardContent className="p-8">
                   <div className="mb-6 flex h-16 w-16 items-center justify-center rounded-full bg-amber-100">
@@ -484,33 +483,6 @@ export default function Home() {
                       <CheckCircle className="h-6 w-6 flex-shrink-0 text-amber-600" />
                       <span>
                         Questions that lead to &quot;aha!&quot; moments
-                      </span>
-                    </li>
-                  </ul>
-                </CardContent>
-              </Card>
-
-              <Card className="bg-white border-2 border-amber-100 shadow-sm hover:shadow-lg transition-all duration-300 overflow-hidden rounded-3xl">
-                <CardContent className="p-8">
-                  <div className="mb-6 flex h-16 w-16 items-center justify-center rounded-full bg-amber-100">
-                    <Book className="h-8 w-8 text-amber-700" />
-                  </div>
-                  <h3 className="text-xl font-semibold text-amber-900 mb-4">
-                    English as Expression
-                  </h3>
-                  <ul className="space-y-3 text-amber-700">
-                    <li className="flex items-start gap-3">
-                      <CheckCircle className="h-6 w-6 flex-shrink-0 text-amber-600" />
-                      <span>Stories that come alive</span>
-                    </li>
-                    <li className="flex items-start gap-3">
-                      <CheckCircle className="h-6 w-6 flex-shrink-0 text-amber-600" />
-                      <span>Writing that flows from the heart</span>
-                    </li>
-                    <li className="flex items-start gap-3">
-                      <CheckCircle className="h-6 w-6 flex-shrink-0 text-amber-600" />
-                      <span>
-                        Reading adventures we&apos;ll treasure together
                       </span>
                     </li>
                   </ul>

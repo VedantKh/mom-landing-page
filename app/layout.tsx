@@ -16,13 +16,12 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Edvance | K-8 Private Tutor in Abu Dhabi",
   description:
-    "15-year experienced tutor and mom offering Math, Science & English coaching for elementary and middle school students in Abu Dhabi. Book a free consultation.",
+    "15-year experienced tutor and mom offering Math & Science coaching for elementary and middle school students in Abu Dhabi. Book a free consultation.",
   keywords: [
     "private tutor Abu Dhabi",
     "K-8 tutoring Abu Dhabi",
     "math tutor Abu Dhabi",
     "science tutor Abu Dhabi",
-    "english tutor Abu Dhabi",
     "home tutoring Abu Dhabi",
     "online tutoring Abu Dhabi",
     "elementary tutoring",
@@ -52,14 +51,14 @@ export const metadata: Metadata = {
     url: "https://edvancetutor.com/",
     title: "Edvance | K-8 Private Tutor in Abu Dhabi",
     description:
-      "15-year experienced tutor and mom offering Math, Science & English coaching for elementary and middle school students in Abu Dhabi. Book a free consultation.",
+      "15-year experienced tutor and mom offering Math & Science coaching for elementary and middle school students in Abu Dhabi. Book a free consultation.",
     siteName: "Shivani's Tutoring",
     images: [
       {
         url: "https://edvancetutor.com/assets/hero.png",
         width: 1200,
         height: 630,
-        alt: "Shivani Khanna - Professional K-8 Tutor in Abu Dhabi offering Math, Science & English coaching",
+        alt: "Shivani Khanna - Professional K-8 Tutor in Abu Dhabi offering Math & Science coaching",
       },
     ],
   },
@@ -67,7 +66,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Edvance | K-8 Private Tutor in Abu Dhabi",
     description:
-      "15-year experienced tutor and mom offering Math, Science & English coaching for elementary and middle school students in Abu Dhabi. Book a free consultation.",
+      "15-year experienced tutor and mom offering Math & Science coaching for elementary and middle school students in Abu Dhabi. Book a free consultation.",
     images: ["https://edvancetutor.com/assets/hero.png"],
     creator: "@shivanitutoring",
   },
@@ -87,7 +86,7 @@ const structuredData = {
       name: "Shivani's Tutoring",
       alternateName: "Edvance",
       description:
-        "Professional K-8 tutoring services in Abu Dhabi offering personalized Math, Science, and English coaching with 15+ years of experience.",
+        "Professional K-8 tutoring services in Abu Dhabi offering personalized Math and Science coaching with 15+ years of experience.",
       url: "https://edvancetutor.com/",
       telephone: "+971-50-596-4988",
       email: "hello@edvancetutor.com",
@@ -124,7 +123,7 @@ const structuredData = {
       serviceType: "Educational Tutoring",
       name: "K-8 Private Tutoring Services",
       description:
-        "Personalized tutoring in Mathematics, Science, and English for elementary and middle school students (Grades K-8).",
+        "Personalized tutoring in Mathematics and Science for elementary and middle school students (Grades K-8).",
       provider: {
         "@id": "https://edvancetutor.com/#business",
       },
@@ -152,15 +151,6 @@ const structuredData = {
               name: "Science Tutoring",
               description:
                 "Hands-on experiments, nature-connected learning, and questions that lead to 'aha!' moments.",
-            },
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "English Tutoring",
-              description:
-                "Stories that come alive, writing that flows from the heart, and reading adventures to treasure together.",
             },
           },
         ],
@@ -249,7 +239,7 @@ const structuredData = {
           name: "What subjects do you tutor?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "I specialize in Mathematics, Science, and English for grades K-8. Each subject is taught with a personalized approach that honors your child's unique learning style.",
+            text: "I specialize in Mathematics and Science for grades K-8. Each subject is taught with a personalized approach that honors your child's unique learning style.",
           },
         },
         {

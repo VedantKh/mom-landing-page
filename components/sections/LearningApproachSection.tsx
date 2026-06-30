@@ -1,7 +1,6 @@
 import {
   Calculator,
   Microscope,
-  Book,
   CheckCircle,
   House,
   Monitor,
@@ -34,15 +33,6 @@ const subjects = [
       "Hands-on experiments that amaze",
       "Nature-connected learning",
       'Questions that lead to "aha!" moments',
-    ],
-  },
-  {
-    icon: Book,
-    title: "English as Expression",
-    features: [
-      "Stories that come alive",
-      "Writing that flows from the heart",
-      "Reading adventures we'll treasure together",
     ],
   },
 ];
@@ -103,7 +93,7 @@ export default function LearningApproachSection() {
         <SectionHeader
           title="Learning that feels like"
           subtitle="coming home"
-          description="Every child learns differently, and I celebrate those differences. Here's how we'll create magic together in Math, Science, and English."
+          description="Every child learns differently, and I celebrate those differences. Here's how we'll create magic together in Math and Science."
         />
 
         <div className="grid gap-8 md:grid-cols-3 max-w-6xl mx-auto">
