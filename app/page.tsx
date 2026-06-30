@@ -273,17 +273,6 @@ export default function Home() {
                     the scientific method, I work to build confidence, spark
                     curiosity, and ensure long-term retention.
                   </p>
-                  <p className="text-lg">
-                    I also offer specialised{" "}
-                    <span className="font-bold">Phonics tutoring</span> to help
-                    young learners develop strong reading and spelling skills. I
-                    understand how important it is for children to build a solid
-                    foundation in phonics early on, which sets them up for
-                    success in all areas of literacy. Through engaging, tailored
-                    activities, I support each child in recognising sounds,
-                    blending words, and improving their fluency — making reading
-                    enjoyable and empowering.
-                  </p>
                 </div>
               </div>
             </div>
